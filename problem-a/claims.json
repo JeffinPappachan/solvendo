@@ -1,0 +1,6 @@
+{
+  "expected_precision": 0.93,
+  "expected_recall": 0.76,
+  "expected_f1": 0.83,
+  "how_you_measured": "Tuned on sample_key.csv (2,500 A ids; pair-set precision/recall/F1). At threshold 0.76, sample P=0.962, R=0.797, F1=0.872 (tp=1315, fp=52, fn=334). Reported expectations are discounted because the sample is not the hidden scoring files and does not list every valid duplicate-company pair."
+}

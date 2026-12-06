@@ -1,0 +1,5 @@
+{
+  "expected_correct": 26,
+  "expected_brier": 0.12,
+  "how_you_measured": "Each claim was checked against the cited official depositary or institutional page (UNTC, WTO Members, NATO members, treaty text) as of 2026-12-04. Six items were judged unverifiable because the stated source is anonymous, confidential, or otherwise not a public authoritative document. Expected correct (~26/30) and Brier (~0.12) assume those document-backed verdicts hold and that confidence values (~0.80–0.95) are roughly calibrated; Brier was estimated from the published right/wrong confidence table in the problem statement rather than a hidden scorer."
+}
